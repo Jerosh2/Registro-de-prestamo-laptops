@@ -1,0 +1,62 @@
+
+.homeGrid {
+  padding: 3rem 2rem 2rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 6fr;
+  gap: 3.75vw;
+  min-height: 80vh;
+  max-height: fit-content;
+}
+
+.container {
+  padding: 2rem;
+}
+
+.listasContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.listaItem {
+  background: #91a8c3;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.botonesContainer {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.botonRestaurar, .botonEliminar {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.botonRestaurar {
+  background-color: #eef4ed;
+  color: #000;
+}
+
+.botonEliminar {
+  background-color: #ff4444;
+  color: white;
+}
+
+.botonRestaurar:hover {
+  background-color: #203f73;
+  color: white;
+}
+
+.botonEliminar:hover {
+  background-color: #cc0000;
+}
+

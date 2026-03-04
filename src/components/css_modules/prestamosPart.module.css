@@ -1,0 +1,171 @@
+.prestamosContainer {
+  background-color: #91a8c3;
+  border-radius: 0.5vw;
+  min-height: auto;
+}
+
+/* contenedor que permite scroll horizontal cuando la tabla se desborda */
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch; /* suaviza el scroll en dispositivos táctiles */
+}
+
+.prestamosTabla {
+  /* permitir que la tabla se expanda más allá del contenedor
+     para que el wrapper pueda mostrar scroll horizontal */
+  width: auto;
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.prestamosTabla thead th {
+  padding: 10px 8px;
+  font-weight: bold;
+  background: #0d47a1;
+  color: #fff;
+  border: 1px solid #1a237e;
+  font-size: 1.1em;
+}
+.prestamosTabla thead th:last-child {
+  border-right: none;
+}
+.prestamosTabla tbody td {
+  background: #5da1ee;
+  color: #000000;
+  font-weight: bold;
+  padding: 8px 6px;
+  border: 1px solid rgb(51, 51, 51);
+  font-size: 1.1em;
+}
+
+.botonAcciones {
+  border: 2px solid #222;
+  margin: 0 0.5em 0 0.5em;
+  background: #0d47a1;
+  color: rgb(255, 255, 255);
+  border-radius: 5px;
+  text-align: center;
+  min-width: 17px;
+  min-height: 17px;
+
+}
+.botonAcciones:hover {
+  background: #236dc2;
+  cursor: pointer;
+}
+
+.botonAcciones:disabled,
+.botonDeshabilitado {
+  background: #90a4ae !important;
+  border-color: #78909c !important;
+  color: #eceff1 !important;
+  cursor: not-allowed !important;
+  opacity: 0.7;
+}
+
+.botonAcciones:disabled:hover,
+.botonDeshabilitado:hover {
+  background: #90a4ae !important;
+  cursor: not-allowed !important;
+}
+
+/* Estilos para edición de carros */
+.carrosEditContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  background: white;
+  border-radius: 4px;
+  min-width: 250px;
+}
+
+.carroMaquinasRow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.carroSelect {
+  width: 60px;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.maquinasInput {
+  flex: 1;
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.eliminarCarroBtn {
+  background: none;
+  border: 1px solid #ff4444;
+  color: #ff4444;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+}
+
+.eliminarCarroBtn:hover {
+  background: #ff4444;
+  color: white;
+}
+
+.agregarCarroBtn {
+  align-self: center;
+  background: #eef4ed;
+  border: 1px solid #222;
+  padding: 4px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.agregarCarroBtn:hover {
+  background: #dde6dc;
+}
+
+.agregarCarroBtn:disabled {
+  background: #eee;
+  border-color: #ccc;
+  color: #999;
+  cursor: not-allowed;
+}
+
+/* fila tenue para préstamos devueltos */
+.prestamoDevuelto td {
+  background: #cfd8dc !important; /* gris claro */
+  color: #444 !important;
+  font-weight: normal !important;
+}
+
+/* botones en fila devuelta: gris y no interactivo */
+.prestamoDevuelto {
+  background: #b0bec5 !important; /* gris medio */
+  border-color: #90a4ae !important;
+  color: #5f6368 !important;
+  cursor: default !important;
+  opacity: 0.85;
+}
+.prestamoDevuelto .botonDevueltas:hover,
+.prestamoDevuelto {
+  background: #b0bec5 !important;
+}
