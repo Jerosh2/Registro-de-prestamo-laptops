@@ -1,12 +1,30 @@
-# React + Vite
+Requerimientos: 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+-Node.js instalado
 
-Currently, two official plugins are available:
+-Git instalado
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-XAMPP instalado
 
-## Expanding the ESLint configuration
+Abrir XAMPP.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Arrancar los servicios de Apache y MySQL.
+
+Abrir PHPmyadmin.
+
+Crear una base de datos con nombre pdcp-sql.
+
+En esta BDD seleccionada, importar el archivo contenido dentro de la carpeta BDD.
+
+Abrir la carpeta del proyecto en una consola de git bash o en un ide/editor de texto como VScode.
+
+En una consola de bash ejecutar el comando “npm i”, que instala las dependencias y backend al software.
+
+En otra consola bash ejecutar el comando “node index.js”, se debería ver el mensaje “Servidor corriendo en http://localhost:3000
+ Conexión a la base de datos exitosa”
+En la primera consola bash o en otra cualquiera (no puede ser la del paso anterior) ejecutar “npm run dev”
+Se debería ver esto:
+   Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+Ahora ingresar al software con las credenciales: Usuario: “admin” Contraseña:“admin”.
